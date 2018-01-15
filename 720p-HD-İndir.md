@@ -1,0 +1,2 @@
+Söz dizisinin bugün 29.bölümü 720p HD kalitesinde yayınlandı. Sitemizden sansürsüz, logosuz ve reklamsız olarak indirebileceğiniz dizinin diğer bölümlerini de sayfamızda bulabilirsiniz. MP4, Tek Parça, İndir, HD, 1080p, 720p
+[Söz 29.Bölüm 720p HD İndir](http://indir.ninja/diziler/soz-29-bolum-15-01-2018-720p-hd-indir-izle/)
